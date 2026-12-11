@@ -51,4 +51,4 @@ jobs:
           SPRING_DATASOURCE_URL: jdbc:postgresql://localhost:5432/aeroclub_db
           SPRING_DATASOURCE_USERNAME: aeroclub_user
           SPRING_DATASOURCE_PASSWORD: aeroclub_password
-        run: ./mvnw -B verify
+        run: chmod +x ./mvnw && ./mvnw -B verify
